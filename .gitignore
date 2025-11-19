@@ -1,0 +1,16 @@
+# --- System & Environment (WAJIB ADA) ---
+tfenv/
+venv/
+env/
+.venv/
+__pycache__/
+*.pyc
+
+# --- IDE Settings (Biar gak nyampah) ---
+.idea/
+.vscode/
+
+# --- Dataset (Sangat Disarankan) ---
+# Dataset biasanya terlalu besar untuk GitHub gratisan.
+# Hapus tanda pagar di bawah jika dataset Anda besar:
+dataset/
